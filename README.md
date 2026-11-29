@@ -2,7 +2,9 @@
 
 Aplicación web para reservar espacios de trabajo en un coworking. Cada persona entra con su cuenta, elige un espacio, escoge día y hora, y listo. El equipo administrador ve todo lo que pasa en un solo lugar.
 
-> Proyecto académico del Módulo 3 · Java Full Stack Developer · Dev Senior Code.
+## 🧪 Pruebas de la web
+
+Mira el recorrido paso a paso, con imágenes, en la [guía de pruebas de la web](PRUEBAS-WEB.md).
 
 ## ¿Qué se puede hacer?
 
